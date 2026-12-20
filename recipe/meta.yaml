@@ -3,7 +3,7 @@
 
 package:
   name: r-knitrbootstrap
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: fbc1e8df2f9b17139d1156a17b890f3a50d356701862227981535ca50a21838a
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
